@@ -44,6 +44,10 @@ notebook.ipynb        # Development and experimentation notebook
 3. Run the application:
    streamlit run app.py
 
+## Live Demo
+
+[View Live Application](https://lifestyle-health-intelligence.streamlit.app/)
+
 ## Usage
 
 Enter lifestyle parameters such as sleep duration, stress level, physical activity, heart rate, and daily steps through the web interface. The system will predict the corresponding health risk level and display the result.
